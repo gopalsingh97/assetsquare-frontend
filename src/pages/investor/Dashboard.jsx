@@ -10,9 +10,8 @@ import {
   PieChart as PieIcon,
 } from 'lucide-react';
 
-import PropertyComparison from '@/components/property/PropertyComparison';
-import InvestmentGoalPlanner from '@/components/investor/InvestmentGoalPlanner';
-
+import PropertyComparison from '@/property/PropertyComparison';
+import InvestmentGoalPlanner from '@/investor/InvestmentGoalPlanner';
 import { Card, CardBody, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
