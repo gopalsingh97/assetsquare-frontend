@@ -8,6 +8,7 @@ import PropertyDetail from '@/pages/public/PropertyDetail';
 import Login from '@/pages/public/Login';
 import Signup from '@/pages/public/Signup';
 import { Forbidden, NotFound } from '@/pages/public/AuthStub';
+
 import Dashboard from '@/pages/investor/Dashboard';
 import Portfolio from '@/pages/investor/Portfolio';
 import Checkout from '@/pages/investor/Checkout';
