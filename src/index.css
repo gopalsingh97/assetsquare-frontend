@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-canvas font-sans text-ink antialiased; font-variant-numeric: tabular-nums; }
+  h1, h2, h3, h4 { @apply text-navy; }
+  :focus-visible { @apply outline-none ring-2 ring-gold ring-offset-2; }
+}
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .section-title { @apply text-2xl font-bold tracking-tight text-navy sm:text-3xl; }
+  .label { @apply mb-1 block text-sm font-medium text-ink; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
